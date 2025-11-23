@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: var(--shabnam);
+  box-sizing: border-box;
+  scrollbar-color: #5d7a9f #f5f5f5;
+  scroll-behavior: smooth;
+}
+:root {
+  --shabnam: shabnam;
+  --iransans: iransans;
+  --IRANSansWeb: IRANSansWeb;
+  --HoverText: #0a295a;
+}
+.wraper {
+  width: 100%;
+  background-color: #fafafa;
+}
+@font-face {
+  font-family: shabnam;
+  src: url(../Fonts/Shabnam\ Font/Shabnam.eot);
+  src: url(../Fonts/Shabnam\ Font/Shabnam.ttf);
+  src: url(../Fonts/Shabnam\ Font/Shabnam.woff);
+  src: url(../Fonts/Shabnam\ Font/Shabnam.woff2);
+}

@@ -1,0 +1,41 @@
+.labelSearch {
+  /*svg*/
+  width: 30px;
+  height: 30px;
+  margin-top: 7px;
+}
+
+.svgBasket {
+  width: 25px;
+  height: 25px;
+  transition: all ease-in-out 0.2s;
+  &:hover {
+    fill: #0a295a;
+  }
+}
+.squareLeft {
+  width: 20px;
+  height: 20px;
+}
+.mapchevron {
+  width: 12px;
+  height: 12px;
+}
+.svgNO {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px;
+  img {
+    &:nth-last-of-type(1) {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
+.acount{
+   width: 20px;
+  height: 20px;
+}

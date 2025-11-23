@@ -1,0 +1,92 @@
+.screenRotating {
+  width: 100%;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .screenRotating__center {
+    width: 75%;
+    height: 85%;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    .screenRotating__Title {
+      font-family: var(--shabnam);
+      font-size: 24px;
+      color: rgba(0, 0, 0, 0.87);
+      font-weight: 700;
+    }
+    .slider {
+      width: 100%;
+      height: 80%;
+      
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 85%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+}
+.swiper-button-next {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  border: 1px solid rgb(226, 232, 240);
+  background-color: rgb(255, 255, 255);
+  transition: 200ms;
+  &:hover {
+    background-color: rgb(193, 193, 193);
+  }
+  &:hover .swiper-navigation-icon{
+    color: rgb(1, 1, 1);
+  }
+  .swiper-navigation-icon {
+    width: 12px;
+    height: 12px;
+    color: rgba(0, 0, 0, 0.38);
+    
+  }
+}
+.swiper-button-prev {
+  width: 40px;
+  height: 40px;
+ 
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(226, 232, 240);
+  transition: 200ms;
+  &:hover {
+    background-color: rgb(193, 193, 193);
+  }
+  &:hover .swiper-navigation-icon{
+    color: rgb(1, 1, 1);
+  }
+  .swiper-navigation-icon {
+    width: 12px;
+    height: 12px;
+    color: rgba(0, 0, 0, 0.38);
+  }
+}

@@ -1,0 +1,107 @@
+.lastArticle {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .lastArticle__center {
+    width: 75%;
+    height: 350px;
+
+    .lastArticle__Top {
+      width: 100%;
+      height: 24%;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      .textLeft {
+        width: 20%;
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: end;
+        align-items: center;
+        cursor: pointer;
+        gap: 5px;
+        span {
+          color: #4e5e60;
+          font-size: 14px;
+        }
+      }
+      .textRight {
+        width: 80%;
+        height: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        span {
+          color: #4e5e60;
+          font-size: 24px;
+          font-weight: bold;
+        }
+      }
+    }
+    .lastArticle__Bottom {
+      width: 100%;
+      height: 70%;
+      position: relative;
+      .slider {
+        width: 100%;
+        height: 80%;
+        position: relative;
+        .myArticle {
+          width: 100%;
+          height: 270px;
+        }
+        .swiper-slide {
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+            0 2px 4px -1px rgba(0, 0, 0, 0.06);
+          width: 296px !important;
+          margin: 0 5px;
+          height: 220px;
+          text-align: center;
+          font-size: 14px;
+          background: #ffffff;
+          display: flex;
+          flex-direction: column;
+          justify-content: start;
+          align-items: center;
+          gap: 12px;
+          border-radius: 16px;
+          overflow: hidden;
+          cursor: pointer;
+          img {
+            display: block;
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+          }
+          h3 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            span {
+              padding: 0 16px;
+              font-size: 14px;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+  background-color: #eaecf8;
+  opacity: 1;
+}
+.swiper-pagination-bullet-active {
+  background-color: #222222;
+}

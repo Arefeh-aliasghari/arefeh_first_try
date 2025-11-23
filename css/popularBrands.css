@@ -1,0 +1,107 @@
+.popularBrands {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .popularBrands__center {
+    width: 75%;
+    height: 85%;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 10px;
+    .popularBrands__Title {
+      font-family: var(--shabnam);
+      font-size: 24px;
+      color: #757575;
+      font-weight: 700;
+      margin-right: 20px;
+    }
+    .slider {
+      width: 100%;
+      height: 80%;
+      padding: 0 20px;
+      position: relative;
+      .swiper {
+        width: 100%;
+        height: 100%;
+        padding: 10px 20px;
+      }
+
+      .swiper-slide {
+        height: 112px;
+        width: 190px;
+        background-color: white;
+        border-radius: 16px;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+          0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        transition: 200ms;
+        cursor: pointer;
+        &:hover {
+          translate: 0 -10px;
+        }
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 85%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+}
+.swiper-button-next {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgb(226, 232, 240);
+  background-color: rgb(255, 255, 255);
+  transition: 200ms;
+  &:hover {
+    background-color: rgb(193, 193, 193);
+  }
+  &:hover .swiper-navigation-icon {
+    color: rgb(1, 1, 1);
+  }
+  .swiper-navigation-icon {
+    width: 12px;
+    height: 12px;
+    color: rgba(0, 0, 0, 0.38);
+  }
+}
+.swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  z-index: 1000000;
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(226, 232, 240);
+  transition: 200ms;
+  &:hover {
+    background-color: rgb(193, 193, 193);
+  }
+  &:hover .swiper-navigation-icon {
+    color: rgb(1, 1, 1);
+  }
+  .swiper-navigation-icon {
+    width: 12px;
+    height: 12px;
+    color: rgba(0, 0, 0, 0.38);
+  }
+}
+.mySwiper__3 {
+  padding-left: 10px;
+  padding-right: 10px;
+}
